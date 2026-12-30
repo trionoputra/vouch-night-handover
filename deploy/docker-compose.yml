@@ -1,7 +1,9 @@
 # Deploy on the staging server: docker compose -f deploy/docker-compose.yml up -d --build
 services:
   handover:
-    build: ..
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
     container_name: handover-api
     restart: unless-stopped
     env_file: ../.env            # ANTHROPIC_API_KEY, LLM_MODEL (never commit .env)
