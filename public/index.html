@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Night handover</title>
+<style>
+  body { font: 15px/1.45 system-ui, sans-serif; margin: 0 auto; max-width: 860px; padding: 16px; color: #1d1d1f; }
+  header { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 12px; }
+  h1 { font-size: 20px; margin: 0 12px 0 0; }
+  button, input { font: inherit; padding: 6px 10px; }
+  .status { padding: 10px 12px; border-radius: 6px; margin: 10px 0; }
+  .loading { background: #eef4ff; }
+  .error { background: #fdecec; color: #8a1c1c; }
+  .warnings { background: #fff7e0; border: 1px solid #f0d58a; }
+  .warnings li { margin: 2px 0; }
+  section h2 { font-size: 16px; margin: 18px 0 6px; padding-bottom: 4px; border-bottom: 2px solid #ddd; }
+  section.act h2 { border-color: #d33; color: #b00; }
+  section.pending h2 { border-color: #e6a100; }
+  section.fyi h2 { border-color: #9a9a9a; color: #555; }
+  .item { border: 1px solid #e3e3e3; border-radius: 6px; padding: 8px 10px; margin: 6px 0; }
+  .badge { display: inline-block; font-size: 12px; padding: 1px 6px; border-radius: 10px; background: #eee; margin-right: 6px; }
+  .flag { font-size: 13px; color: #8a4b00; margin-top: 4px; }
+  details { margin-top: 6px; }
+  summary { cursor: pointer; color: #0b5cad; font-size: 13px; }
+  .source { background: #f6f6f6; border-left: 3px solid #bbb; padding: 6px 8px; margin: 6px 0; white-space: pre-wrap; font-size: 13px; }
+  .source .meta { color: #666; font-size: 12px; display: block; margin-bottom: 2px; }
+  .muted { color: #666; font-size: 13px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Night handover</h1>
+  <label>Morning of <input type="date" id="morning" value="2026-05-30"></label>
+  <button id="go">Generate</button>
+  <span class="muted">Sample feed: Lumen Boutique Hotel</span>
+</header>
+<div id="status"></div>
+<div id="warnings"></div>
+<div id="out"></div>
+<script src="/app.js"></script>
+</body>
+</html>
